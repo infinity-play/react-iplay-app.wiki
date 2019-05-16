@@ -37,7 +37,7 @@ SATISFAZER SEUS TELESPECTADORES | <br> | ![ruim](https://cdn.discordapp.com/atta
 
 * **Nodejs** é uma plataforma de desenvolvimento para usar javascript no backend, podendo desenvolver qualquer aplicação no lado do servidor, desde apis até sistema completo fullstack.
 
-* **NPM** 
+* **NPM** é um gerenciador de dependencias para javascript que te permite utilizar conteudos de terceiros podendo ser gratuitos ou pagos, pode-se instalar ferramentas locais para seu projeto, bem como blibiotecas globais, que são compartilhada entre mais de um projeto.
 
 * **PHP** a linguagem PHP tem ótimos frameworks para trabalhar com APIs, permite fazer projetos muito grandes de forma altamente escalavel, e manter o desenvolvimento constante.
 
@@ -67,6 +67,10 @@ Escrito totalmente em javascript o player multi-plataforma funciona de forma lev
 ### Download
 existem 2 ferramentas gratuitas para download de conteúdo, uma delas é um botão rápido que apenas baixa seu video ou musica de acordo com a configuração de audiência daquele vídeo, isso é a qualidade e idioma, e legenda que você está assistindo no momento. ou pode optar por uma opção mais personalizada escolhendo formato e qualidade de audio e video, idioma da dublagem e possibilidade de baixar legenda, apenas acessando o menu.
 
+## Aplicativo
+
+IPlay é a proposta de uma plataforma de compartilhamento de conteudo totalmente livre, buscando a melhor qualidade possível e satisfação dos seus telespectadores, tratando de maneira totalmente transparente administração do conteúdo, e com nenhuma forma de abuso tais como censura, manipulação, repressão ou propagandas excessivas.
+Desenvolvida com seu código fonte aberto, usuários pode propor novas melhorias ao código da aplicação. A Plataforma trabalha com recursos premium e freemium, priorizando os serviços gratuitos graças ao apoio de seus membros, todos os serviços oferecidos são voltados a melhorar a experiencia de uso.
 
 * **Protótipo**
 
