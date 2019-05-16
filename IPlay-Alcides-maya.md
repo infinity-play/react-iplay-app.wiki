@@ -69,8 +69,8 @@ existem 2 ferramentas gratuitas para download de conteúdo, uma delas é um bot�
 
 ## Aplicativo
 
-IPlay é a proposta de uma plataforma de compartilhamento de conteudo totalmente livre, buscando a melhor qualidade possível e satisfação dos seus telespectadores, tratando de maneira totalmente transparente administração do conteúdo, e com nenhuma forma de abuso tais como censura, manipulação, repressão ou propagandas excessivas.
-Desenvolvida com seu código fonte aberto, usuários pode propor novas melhorias ao código da aplicação. A Plataforma trabalha com recursos premium e freemium, priorizando os serviços gratuitos graças ao apoio de seus membros, todos os serviços oferecidos são voltados a melhorar a experiencia de uso.
+IPlay é a proposta de uma plataforma de compartilhamento de conetudo totalmente livre, buscando a melhor qualidade possível e satisfação dos seus telespectadores, tratando de maniera totalmente transparente administração do conteúdo, e com nenhuma forma de abuso tais como censura, manipulação, repressão ou propagandas excessivas.
+Desenvolvida com seu codigo fonte aberto, usuarios pode propor novas melhorias ao codigo da apicação. A Plataforma trabalha com recursos premium e freemium, prioriznado os serviços gratuitos graças ao apoio de seus membros, todos os serviços oferecidos são voltados a melhorar a experiencia de uso.
 
 * **Protótipo**
 
@@ -78,3 +78,18 @@ Home Screen | View Screen
 ----------- | ------------
 ![view](https://media.discordapp.net/attachments/268884978132058112/573636839064469514/f7120219-fb2a-4cfa-979d-ffce8c15d850.png) | ![view](https://cdn.discordapp.com/attachments/268884978132058112/573637355760648203/c5298112-fa79-4615-adde-14beda6fb23a.png)
 
+
+* **Interfaces**
+
+Descrição | <br>
+--------- | :---
+Home | <br>
+![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685789995663401/image0.png) | <br>
+About | <br>
+![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685783733436438/image2.png) | <br>
+Login | <br>
+![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685790243127296/image1.png) | <br>
+Main Menu | <br>
+![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685785725992961/image3.png) | <br>
+Video *(dev)* | <br>
+![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685787508572187/image4.png) | <br>
