@@ -1,5 +1,5 @@
 ![capa do trabalho](https://cdn.discordapp.com/attachments/578643219479527427/578661587938967552/iplay-capa.png)
-> Desenvolvido por: Rodrigo Dornelles, Samir, Guilherme
+> Desenvolvido por: Rodrigo Dornelles, Samir Cousen, Guilherme Pereira
 
 <br>
 
