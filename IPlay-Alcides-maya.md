@@ -2,11 +2,33 @@
 > Desenvolvido por: Rodrigo Dornelles
 <br>
 
-## sobre a plataforma
+## Sobre a Plataforma
 
 Iplay proporciona ao usuario a melhor experiencia para consumir conteúdo multimídia, fornecendo o serviço de aplicativo voltado para ser simples e totalmente intuitivo para se beneficiar, também pode usufruir de diversos recursos e features do projeto, que dão destaque a qualidade de seu lazer, assim uma aplicação muito leve e rápida, com uma interface simples e limpa que oferece um ótimo conforto para assistir videos, escutar musicas e podcasts.
 A Plataforma contará com opções gratuitas e pagas , tanto para produtores de conteúdo, quanto para membros telespectadores que vão usufruir da melhor qualidade de entretenimento, diferentes vídeos receberão diferentes atenções em suas publicações.
+<br><br><br>
 
+## Funcionamento da Plataforma
+
+Com intuito de fornecer a melhor experiencia possível, a plataforma é divida em duas categorias de serviços, assim podemos dar prioridade a recursos mais importantes enquanto outros serviços distribuídos a parte de nosso produto.
+
+* **Produto Principal** você pode usufruir de maneira totalmente gratuita de nossa plataforma, nossa prioridade, são os serviços de indexação e player multimídia e tudo que está incluso nesta área, você não precisa pagar nada, para ter a melhor experiencia totalmente freemium.
+
+* **Serviço Secundário** para usuários colaboradores, temos a oportunidade de deixar um espaço para armazenamento de entretenimento em nossos mirror. mas para isso deve seguir as nossas diretrizes impostas para a segurança legal da plataforma.
+
+![Diagrama-1](https://cdn.discordapp.com/attachments/578643219479527427/578662112147013652/diagrama.png)
+
+### Indexação
+oferecemos nosso serviço primário, como ferramenta de indexação de conteúdo de entretimento, em nossa ferramenta de busca, e assinaturas de canais.
+### Upload
+embora seja uma plataforma de videos e musicas, a hospedagem de videos é um serviço a parte que pode ser utilizado em nossa plataforma, para uma melhor otimização de gastos, os produtores de conteúdo tem duas opções de divulgar seus vídeos nesta plataforma, uma gratuita que seria o mirror próprio pelo cliente (servidor privado FTP), utilizando-se apenas do serviços de indexação, divulgação e afins. ou caso queira conforto de nossa hospedagem de videos prestamos este serviço com pagamento de nossa moeda interna, assim os recursos financeiros da plataforma serão melhor utilizados para (escrever algo sobre o player video).
+### Publicidade 
+os produtores de conteúdo utilizam como principal serviço da plataforma a divulgação de entretenimento, seus seguidores podem receber notificações visualizarem postagem de novos videos, musicas e podcasts em sua propiá timeline, ou de outros telespectadores que compartilham seus gostos.
+### MediaPlayer
+Escrito totalmente em javascript o player multi-plataforma funciona de forma leve e rápida em diversos sistemas como HTML5, IOS, Android, oferece o recurso de desativar stream de video para economizar recursos de banda, assim pode ouvir somente suas musicas ou podcasts, e tambem pode trocar a faixa de audio para diferentes qualidades e dublagens.
+### Download
+existem 2 ferramentas gratuitas para download de conteúdo, uma delas é um botão rápido que apenas baixa seu video ou musica de acordo com a configuração de audiência daquele vídeo, isso é a qualidade e idioma, e legenda que você está assistindo no momento. ou pode optar por uma opção mais personalizada escolhendo formato e qualidade de audio e video, idioma da dublagem e possibilidade de baixar legenda, apenas acessando o menu.
+<br><br><br>
 
 ## Analise do APP
 
@@ -18,12 +40,12 @@ a aplicação busca usuários que estejam insatisfeitos com o serviços de outra
 
 Comparação entre plataformas | ![youtube](https://cdn.discordapp.com/attachments/578643219479527427/578660177696260106/yt.png) | ![iplay](https://media.discordapp.net/attachments/578643219479527427/578643467098521600/iplay-icon.png?width=64&height=64)
 :------------------------- | - | -
-MULTIPLAS TRACKS DE AUDIO | <br> | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
-DOWNLOAD GRATUITO DE CONTEÚDO | <br> | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
+MULTIPLAS TRACKS DE AUDIO | <br> | ![bom](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
+DOWNLOAD GRATUITO DE CONTEÚDO | <br> | ![bom](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
 PROPAGANDAS ABUSIVAS | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658340905943043/deslike.png) | <br>
-APENAS ESCUTAR AUDIOS | <br> | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
+APENAS ESCUTAR AUDIOS | <br> | ![bom](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
 CONTROLE DE "FAMILY FRIENDLY" | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658340905943043/deslike.png) | <br>
-SATISFAZER SEUS TELESPECTADORES | <br> | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
+SATISFAZER SEUS TELESPECTADORES | <br> | ![bom](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
 
 ### Requerimentos do Projeto
 
@@ -54,12 +76,18 @@ a plataforma abrange todos os tipos de públicos, mas oferece um serviço custom
 
 * **Iplay API** para o funcionamento do aplicativo e website é fundamental que o serviço esteja disponivel.
 
+### Tipos de Usuário
 
-### Escopo 
+<br> | Casual | Registrado | Verificado 
+:---------------- | ------ | ---------- | ---------
+**explorar conteúdo** | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) 
+**assistir videos** | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) 
+**assistir *NFSW*** | <br> | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
+**seguir usuários** | <br> | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
+**modo anonimo** | N/A | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
+**Gerenciar Conteúdo** | <br> | <br> | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) 
 
-![diagrama logico](https://cdn.discordapp.com/attachments/578643219479527427/585441574633340930/conceito_fremium.png) 
-
-## Recursos utilizados 
+### Recursos utilizados 
 
 * **Javascript** o JS é uma linguagem atualmente fullstack, onde pode ser utilizada para desenvolver frontend e backend (node.js),a linguagem oferece ótimos recursos se tratando de alto nível, e otimas bibliotecas que ajudam na produtividade do projeto.
 
@@ -82,28 +110,7 @@ a plataforma abrange todos os tipos de públicos, mas oferece um serviço custom
 * **YII2** é um framework de PHP muito flexível e eficiente, ajuda a desenvolver sistemas complexos e detalhados de forma muito simples e produtiva, alem de ter muitos recursos de segurança e otimização tem ótimos plugins para o desenvolvimento, que facilitam a integração com outras tecnologias
 
 * **Composer** é um gerenciador de pacotes a nível de aplicação para a linguagem de programação PHP, que fornece padrões para gerenciar as suas dependências de software PHP e bibliotecas necessárias. 
-
-
-## Funcionamento da Plataforma
-
-Com intuito de fornecer a melhor experiencia possível, a plataforma é divida em duas categorias de serviços, assim podemos dar prioridade a recursos mais importantes enquanto outros serviços distribuídos a parte de nosso produto.
-
-* **Produto Principal** você pode usufruir de maneira totalmente gratuita de nossa plataforma, nossa prioridade, são os serviços de indexação e player multimídia e tudo que está incluso nesta área, você não precisa pagar nada, para ter a melhor experiencia totalmente freemium.
-
-* **Serviço Secundário** para usuários colaboradores, temos a oportunidade de deixar um espaço para armazenamento de entretenimento em nossos mirror. mas para isso deve seguir as nossas diretrizes impostas para a segurança legal da plataforma.
-
-![Diagrama-1](https://cdn.discordapp.com/attachments/578643219479527427/578662112147013652/diagrama.png)
-
-### Indexação
-oferecemos nosso serviço primário, como ferramenta de indexação de conteúdo de entretimento, em nossa ferramenta de busca, e assinaturas de canais.
-### Upload
-embora seja uma plataforma de videos e musicas, a hospedagem de videos é um serviço a parte que pode ser utilizado em nossa plataforma, para uma melhor otimização de gastos, os produtores de conteúdo tem duas opções de divulgar seus vídeos nesta plataforma, uma gratuita que seria o mirror próprio pelo cliente (servidor privado FTP), utilizando-se apenas do serviços de indexação, divulgação e afins. ou caso queira conforto de nossa hospedagem de videos prestamos este serviço com pagamento de nossa moeda interna, assim os recursos financeiros da plataforma serão melhor utilizados para (escrever algo sobre o player video).
-### Publicidade 
-os produtores de conteúdo utilizam como principal serviço da plataforma a divulgação de entretenimento, seus seguidores podem receber notificações visualizarem postagem de novos videos, musicas e podcasts em sua propiá timeline, ou de outros telespectadores que compartilham seus gostos.
-### MediaPlayer
-Escrito totalmente em javascript o player multi-plataforma funciona de forma leve e rápida em diversos sistemas como HTML5, IOS, Android, oferece o recurso de desativar stream de video para economizar recursos de banda, assim pode ouvir somente suas musicas ou podcasts, e tambem pode trocar a faixa de audio para diferentes qualidades e dublagens.
-### Download
-existem 2 ferramentas gratuitas para download de conteúdo, uma delas é um botão rápido que apenas baixa seu video ou musica de acordo com a configuração de audiência daquele vídeo, isso é a qualidade e idioma, e legenda que você está assistindo no momento. ou pode optar por uma opção mais personalizada escolhendo formato e qualidade de audio e video, idioma da dublagem e possibilidade de baixar legenda, apenas acessando o menu.
+<br><br><br>
 
 ## Aplicativo
 
@@ -115,8 +122,7 @@ Desenvolvida com seu código fonte aberto, usuarios pode propor novas melhorias 
 ### Dificuldades
 
 ### Melhorias Futuras 
-
-
+<br><br><br>
 
 ## Design 
 
@@ -125,7 +131,6 @@ Desenvolvida com seu código fonte aberto, usuarios pode propor novas melhorias 
 Home Screen | View Screen
 ----------- | ------------
 ![view](https://media.discordapp.net/attachments/268884978132058112/573636839064469514/f7120219-fb2a-4cfa-979d-ffce8c15d850.png) | ![view](https://cdn.discordapp.com/attachments/268884978132058112/573637355760648203/c5298112-fa79-4615-adde-14beda6fb23a.png)
-
 
 * **Interfaces**
 
