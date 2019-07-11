@@ -140,21 +140,12 @@ Desenvolvida com seu código fonte aberto, usuarios pode propor novas melhorias 
 
 * **Protótipo**
 
-Home Screen | View Screen
+Layout capa | Layout view
 ----------- | ------------
 ![view](https://media.discordapp.net/attachments/268884978132058112/573636839064469514/f7120219-fb2a-4cfa-979d-ffce8c15d850.png) | ![view](https://cdn.discordapp.com/attachments/268884978132058112/573637355760648203/c5298112-fa79-4615-adde-14beda6fb23a.png)
 
 * **Interfaces**
 
-Descrição | <br>
---------- | :---
-Home | <br>
-![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685789995663401/image0.png) | <br>
-About | <br>
-![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685783733436438/image2.png) | <br>
-Login | <br>
-![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685790243127296/image1.png) | <br>
-Main Menu | <br>
-![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685785725992961/image3.png) | <br>
-Video *(dev)* | <br>
-![screen](https://cdn.discordapp.com/attachments/578643219479527427/578685787508572187/image4.png) | <br>
+Home Screen | View Screen + info | View Screen + More | About Screen
+:---------- | :---------- | :---------- | :-----------
+![screen-view-1](https://cdn.discordapp.com/attachments/578643219479527427/598936326028525578/image0.png) | ![screen-view-1](https://cdn.discordapp.com/attachments/578643219479527427/598937459580993576/image0.png) | ![screen-view-2](https://cdn.discordapp.com/attachments/578643219479527427/598937459585187840/image1.png) | ![screen-about](https://cdn.discordapp.com/attachments/578643219479527427/598937487015936011/image0.png)
