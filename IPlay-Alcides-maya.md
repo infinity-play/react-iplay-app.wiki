@@ -49,7 +49,7 @@ SATISFAZER SEUS TELESPECTADORES | <br> | ![bom](https://cdn.discordapp.com/attac
 
 ### Requerimentos do Projeto
 
-a plataforma abrange todos os tipos de públicos, mas oferece um serviço customizado de acordo com o perfil de usuário, tal como um domínio infatil (com restrição de idade e controle dos pais), escutar apenas músicas e podcasts (sem necessidade do vídeo), ou até mesmo consumir conteúdo nsfw.
+
 
 
 #### Usuário Comum
@@ -75,8 +75,11 @@ a plataforma abrange todos os tipos de públicos, mas oferece um serviço custom
 #### Plataforma
 
 * **Iplay API** para o funcionamento do aplicativo e website é fundamental que o serviço esteja disponivel.
+<br>
 
-### Tipos de Usuário
+### Publico Alvo
+
+a plataforma abrange todos os tipos de públicos, mas oferece um serviço customizado de acordo com o perfil de usuário, tal como um domínio infatil (com restrição de idade e controle dos pais), escutar apenas músicas e podcasts (sem necessidade do vídeo), ou até mesmo consumir conteúdo nsfw.
 
 <br> | Casual | Registrado | Verificado 
 :---------------- | ------ | ---------- | ---------
@@ -86,6 +89,7 @@ a plataforma abrange todos os tipos de públicos, mas oferece um serviço custom
 **seguir usuários** | <br> | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
 **modo anonimo** | N/A | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
 **Gerenciar Conteúdo** | <br> | <br> | ![sim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png) 
+<br>
 
 ### Recursos utilizados 
 
@@ -119,9 +123,17 @@ a plataforma abrange todos os tipos de públicos, mas oferece um serviço custom
 IPlay é a proposta de uma plataforma de compartilhamento de conteúdo totalmente livre, buscando a melhor qualidade possível e satisfação dos seus telespectadores, tratando de maneira totalmente transparente administração do conteúdo, e com nenhuma forma de abuso tais como censura, manipulação, repressão ou propagandas excessivas.
 Desenvolvida com seu código fonte aberto, usuarios pode propor novas melhorias ao codigo da aplicação. A Plataforma trabalha com recursos premium e freemium, priorizando os serviços gratuitos graças ao apoio de seus membros, todos os serviços oferecidos são voltados a melhorar a experiencia de uso.
 
-### Dificuldades
 
 ### Melhorias Futuras 
+
+* **Netlix** Intregação com netflix para assistir series e filmes e comentar sobre o que você acha com seus amigos.
+
+* **Youtube** Intregação completa listando os vídeos de seu youtuber favorito na sua plataforma preferida .
+
+* **ThemePack** sistema de temas personalizados que você pode adiciona-lo facilmente usando sua url.
+
+* **Categorias** vão facilitar sua exploração pelos conteúdos publicados na plataforma. 
+
 <br><br><br>
 
 ## Design 
