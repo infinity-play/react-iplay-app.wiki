@@ -147,3 +147,9 @@ Layout Protótipo |
 Home Screen | View Screen + info | View Screen + More | About Screen
 :---------- | :---------- | :---------- | :-----------
 ![screen-view-1](https://cdn.discordapp.com/attachments/578643219479527427/598936326028525578/image0.png) | ![screen-view-1](https://cdn.discordapp.com/attachments/578643219479527427/598937459580993576/image0.png) | ![screen-view-2](https://cdn.discordapp.com/attachments/578643219479527427/598937459585187840/image1.png) | ![screen-about](https://cdn.discordapp.com/attachments/578643219479527427/598937487015936011/image0.png)
+
+## Diagramas
+
+![freemium-premium](https://cdn.discordapp.com/attachments/578643219479527427/585441574633340930/conceito_fremium.png)
+<br>
+![n-sei](https://cdn.discordapp.com/attachments/578643219479527427/585441620300791809/conceito_global.png)
