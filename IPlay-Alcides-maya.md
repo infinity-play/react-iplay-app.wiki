@@ -138,11 +138,9 @@ Desenvolvida com seu código fonte aberto, usuarios pode propor novas melhorias 
 
 ## Design 
 
-* **Protótipo**
-
-Layout capa | Layout view
------------ | ------------
-![view](https://media.discordapp.net/attachments/268884978132058112/573636839064469514/f7120219-fb2a-4cfa-979d-ffce8c15d850.png) | ![view](https://cdn.discordapp.com/attachments/268884978132058112/573637355760648203/c5298112-fa79-4615-adde-14beda6fb23a.png)
+Layout Protótipo |
+----------- | 
+![layout-capa](https://media.discordapp.net/attachments/268884978132058112/573636839064469514/f7120219-fb2a-4cfa-979d-ffce8c15d850.png)![layout-view](https://cdn.discordapp.com/attachments/268884978132058112/573637355760648203/c5298112-fa79-4615-adde-14beda6fb23a.png) | 
 
 * **Interfaces**
 
