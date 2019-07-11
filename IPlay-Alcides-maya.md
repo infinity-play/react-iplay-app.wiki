@@ -25,12 +25,34 @@ APENAS ESCUTAR AUDIOS | <br> | ![ruim](https://cdn.discordapp.com/attachments/57
 CONTROLE DE "FAMILY FRIENDLY" | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658340905943043/deslike.png) | <br>
 SATISFAZER SEUS TELESPECTADORES | <br> | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
 
-### Requerimentos
+### Requerimentos do Projeto
+
+a plataforma abrange todos os tipos de públicos, mas oferece um serviço customizado de acordo com o perfil de usuário, tal como um domínio infatil (com restrição de idade e controle dos pais), escutar apenas músicas e podcasts (sem necessidade do vídeo), ou até mesmo consumir conteúdo nsfw.
 
 
-#### Usuário
-* **teste** 
+#### Usuário Comum
 
+* **Internet** é necessário uma conexão com a internet estavel.
+
+* **Aplicação** o iplay está disponível para na plataforma web ou como aplicativo para Android e IOS.
+
+#### Usuário Produtor
+
+* **Conta** a publicação de conteúdo de entretimento só pode ser feita por uma conta com email verificado.
+
+* **Email** para validação de uma conta é necessário utilizar um email valido.
+
+* **Navegador** não é possível a publicação e gerenciamento de conteúdo pelo aplicativo mobile, o CMS só se encontra acessível pelo navegador web.
+
+#### Usuário Moderador 
+
+* **Pré-Moderação** os usuários recebem um ranking de moderação conforme suas denuncias e recomendações, que pode torna-lo um ajudante da plataforma. 
+
+* **Processo** o usuário deve ser aprovado conforme suas decisões e imparcialidade como ajudante da moderação.
+
+#### Plataforma
+
+* **Iplay API** para o funcionamento do aplicativo e website é fundamental que o serviço esteja disponivel.
 
 
 ### Escopo 
