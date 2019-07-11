@@ -25,10 +25,23 @@ APENAS ESCUTAR AUDIOS | <br> | ![ruim](https://cdn.discordapp.com/attachments/57
 CONTROLE DE "FAMILY FRIENDLY" | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658340905943043/deslike.png) | <br>
 SATISFAZER SEUS TELESPECTADORES | <br> | ![ruim](https://cdn.discordapp.com/attachments/578643219479527427/578658343023804446/like.png)
 
+### Requerimentos
+
+
+#### Usuário
+* **teste** 
+
+
+
+### Escopo 
+
+![diagrama logico](https://cdn.discordapp.com/attachments/578643219479527427/585441574633340930/conceito_fremium.png) 
 
 ## Recursos utilizados 
 
 * **Javascript** o JS é uma linguagem atualmente fullstack, onde pode ser utilizada para desenvolver frontend e backend (node.js),a linguagem oferece ótimos recursos se tratando de alto nível, e otimas bibliotecas que ajudam na produtividade do projeto.
+
+* **Json** JavaScript Object Notation é um formato de dados que possibilita a tipagem e coleções de objetos, tem uma leitura fácil para o entendimento, alem de ser muito leve e rápido o consumo das informações (parsing) entre as aplicações que se comunicam.
 
 * **React** é uma biblioteca JS, desenvolvida e mantida pela equipe do facebook, mas de código aberto, voltada para criação de interfaces, trabalhando com components.
 
@@ -46,7 +59,7 @@ SATISFAZER SEUS TELESPECTADORES | <br> | ![ruim](https://cdn.discordapp.com/atta
 
 * **YII2** é um framework de PHP muito flexível e eficiente, ajuda a desenvolver sistemas complexos e detalhados de forma muito simples e produtiva, alem de ter muitos recursos de segurança e otimização tem ótimos plugins para o desenvolvimento, que facilitam a integração com outras tecnologias
 
-* **Composer** é um gerenciador de pacotes a nivel de aplicação para a linguagem de programação PHP, que fornece padrões para gerenciar as suas dependências de software PHP e bibliotecas necessárias. 
+* **Composer** é um gerenciador de pacotes a nível de aplicação para a linguagem de programação PHP, que fornece padrões para gerenciar as suas dependências de software PHP e bibliotecas necessárias. 
 
 
 ## Funcionamento da Plataforma
@@ -72,8 +85,18 @@ existem 2 ferramentas gratuitas para download de conteúdo, uma delas é um bot�
 
 ## Aplicativo
 
+### Objetivo
+
 IPlay é a proposta de uma plataforma de compartilhamento de conteúdo totalmente livre, buscando a melhor qualidade possível e satisfação dos seus telespectadores, tratando de maneira totalmente transparente administração do conteúdo, e com nenhuma forma de abuso tais como censura, manipulação, repressão ou propagandas excessivas.
 Desenvolvida com seu código fonte aberto, usuarios pode propor novas melhorias ao codigo da aplicação. A Plataforma trabalha com recursos premium e freemium, priorizando os serviços gratuitos graças ao apoio de seus membros, todos os serviços oferecidos são voltados a melhorar a experiencia de uso.
+
+### Dificuldades
+
+### Melhorias Futuras 
+
+
+
+## Design 
 
 * **Protótipo**
 
