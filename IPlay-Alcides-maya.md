@@ -1,6 +1,5 @@
 ![capa do trabalho](https://cdn.discordapp.com/attachments/578643219479527427/578661587938967552/iplay-capa.png)
-> Desenvolvido por: Rodrigo Dornelles, Samir Cousen, Guilherme Pereira
-
+> Desenvolvido por: Rodrigo Dornelles
 <br>
 
 ## sobre a plataforma
@@ -29,7 +28,7 @@ SATISFAZER SEUS TELESPECTADORES | <br> | ![ruim](https://cdn.discordapp.com/atta
 
 ## Recursos utilizados 
 
-* **Javascript** o JS é uma linguagem atualmente fullstack, onde pode ser utilizada para desenvolver frontend e backend (node.js),a linguagem oferecem ótimos recursos se tratando de alto nível, e otinas bibliotecas que ajudam na produtividade do projeto.
+* **Javascript** o JS é uma linguagem atualmente fullstack, onde pode ser utilizada para desenvolver frontend e backend (node.js),a linguagem oferece ótimos recursos se tratando de alto nível, e otimas bibliotecas que ajudam na produtividade do projeto.
 
 * **React** é uma biblioteca JS, desenvolvida e mantida pela equipe do facebook, mas de código aberto, voltada para criação de interfaces, trabalhando com components.
 
@@ -37,7 +36,11 @@ SATISFAZER SEUS TELESPECTADORES | <br> | ![ruim](https://cdn.discordapp.com/atta
 
 * **Nodejs** é uma plataforma de desenvolvimento para usar javascript no backend, podendo desenvolver qualquer aplicação no lado do servidor, desde apis até sistema completo fullstack.
 
-* **NPM** é um gerenciador de dependencias para javascript que te permite utilizar conteudos de terceiros podendo ser gratuitos ou pagos, pode-se instalar ferramentas locais para seu projeto, bem como blibiotecas globais, que são compartilhada entre mais de um projeto.
+* **~NPM~ (abandonado)**  é um gerenciador de dependências para javascript que te permite utilizar conteúdos de terceiros podendo ser gratuitos ou pagos, pode-se instalar ferramentas locais para seu projeto, bem como bibliotecas globais, que são compartilhadas entre mais de um projeto.
+
+* **Yarn** assim como NPM é um gerenciador dependências para javascript, desenvolvido pelo facebook como outra alternativa, sendo muito mais rápido, capaz de gerenciar de maneira muito melhor a instalação de suas dependências evitando erros conflitantes em ambientes diferentes.
+
+* **Expo** o kit de ferramentas para o desenvolvimento em react-native possui ótimos recursos para teste e depuração que pode ser tudo em tempo real, sem a necessidade de compilação do aplicativo a cada nova alteração, utilizando um pacote já pre-compilado de recursos para desenvolvimento e produção, tornando processo de programação muito mais rapido e eficiente. 
 
 * **PHP** a linguagem PHP tem ótimos frameworks para trabalhar com APIs, permite fazer projetos muito grandes de forma altamente escalavel, e manter o desenvolvimento constante.
 
@@ -50,9 +53,9 @@ SATISFAZER SEUS TELESPECTADORES | <br> | ![ruim](https://cdn.discordapp.com/atta
 
 Com intuito de fornecer a melhor experiencia possível, a plataforma é divida em duas categorias de serviços, assim podemos dar prioridade a recursos mais importantes enquanto outros serviços distribuídos a parte de nosso produto.
 
-* **Produto Principal** você pode usufrui de maneira totalmente gratuita de nossa plataforma, nossa prioridade, são os serviços de indexação e player multimídia e tudo que está incluso nesta área, você não precisa pagar nada, para ter a melhor experiencia totalmente freemium.
+* **Produto Principal** você pode usufruir de maneira totalmente gratuita de nossa plataforma, nossa prioridade, são os serviços de indexação e player multimídia e tudo que está incluso nesta área, você não precisa pagar nada, para ter a melhor experiencia totalmente freemium.
 
-* **Serviço Secundaria** para usuários colaboradores, temos a oportunidade de deixar um espaço para armazenamento de entretenimento em nossos mirror. mas para isso deve seguir as nossas diretrizes impostas para a segurança legal da plataforma.
+* **Serviço Secundário** para usuários colaboradores, temos a oportunidade de deixar um espaço para armazenamento de entretenimento em nossos mirror. mas para isso deve seguir as nossas diretrizes impostas para a segurança legal da plataforma.
 
 ![Diagrama-1](https://cdn.discordapp.com/attachments/578643219479527427/578662112147013652/diagrama.png)
 
@@ -69,8 +72,8 @@ existem 2 ferramentas gratuitas para download de conteúdo, uma delas é um bot�
 
 ## Aplicativo
 
-IPlay é a proposta de uma plataforma de compartilhamento de conetudo totalmente livre, buscando a melhor qualidade possível e satisfação dos seus telespectadores, tratando de maniera totalmente transparente administração do conteúdo, e com nenhuma forma de abuso tais como censura, manipulação, repressão ou propagandas excessivas.
-Desenvolvida com seu codigo fonte aberto, usuarios pode propor novas melhorias ao codigo da apicação. A Plataforma trabalha com recursos premium e freemium, prioriznado os serviços gratuitos graças ao apoio de seus membros, todos os serviços oferecidos são voltados a melhorar a experiencia de uso.
+IPlay é a proposta de uma plataforma de compartilhamento de conteúdo totalmente livre, buscando a melhor qualidade possível e satisfação dos seus telespectadores, tratando de maneira totalmente transparente administração do conteúdo, e com nenhuma forma de abuso tais como censura, manipulação, repressão ou propagandas excessivas.
+Desenvolvida com seu código fonte aberto, usuarios pode propor novas melhorias ao codigo da aplicação. A Plataforma trabalha com recursos premium e freemium, priorizando os serviços gratuitos graças ao apoio de seus membros, todos os serviços oferecidos são voltados a melhorar a experiencia de uso.
 
 * **Protótipo**
 
